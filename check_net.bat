@@ -1,5 +1,5 @@
+:: Script Author: AhmadTlz
 @echo off
-:: Script Author: Ahmad
 setlocal enabledelayedexpansion
 title Internet Connection Monitor - Enhanced
 :MENU
